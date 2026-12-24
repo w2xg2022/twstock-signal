@@ -1,97 +1,97 @@
 {
- "updated": "2026-12-23T15:30:30.563599+00:00",
- "latest_date": "2026-12-23",
+ "updated": "2026-12-24T15:25:21.761119+00:00",
+ "latest_date": "2026-12-24",
  "n_weeks": 99,
  "weeks": [
   {
    "date": "2026-12-18",
    "entry_date": "2026-12-21",
-   "days": 2,
+   "days": 3,
    "status": "running",
-   "our_close": 2.22,
-   "our_max": 3.62,
+   "our_close": 3.24,
+   "our_max": 4.22,
    "our_close_reg": 0.0,
    "our_max_reg": 0.0,
    "weak": 4,
-   "monkey_close": -1.56,
-   "monkey_max": 2.27,
-   "market_twse_close": -4.38,
+   "monkey_close": -1.24,
+   "monkey_max": 2.97,
+   "market_twse_close": -2.41,
    "market_twse_max": 1.39,
-   "market_otc_close": -4.15,
+   "market_otc_close": -4.05,
    "market_otc_max": 0.77
   },
   {
    "date": "2026-12-11",
    "entry_date": "2026-12-14",
-   "days": 7,
+   "days": 8,
    "status": "running",
-   "our_close": -0.02,
-   "our_max": 1.23,
+   "our_close": 0.35,
+   "our_max": 1.45,
    "our_close_reg": 0.0,
    "our_max_reg": 0.0,
    "weak": 2,
-   "monkey_close": 0.64,
-   "monkey_max": 5.03,
-   "market_twse_close": 0.95,
+   "monkey_close": 2.61,
+   "monkey_max": 9.46,
+   "market_twse_close": 3.03,
    "market_twse_max": 7.04,
-   "market_otc_close": 0.38,
+   "market_otc_close": 0.48,
    "market_otc_max": 5.53
   },
   {
    "date": "2026-12-04",
    "entry_date": "2026-12-07",
-   "days": 12,
+   "days": 13,
    "status": "running",
-   "our_close": 5.88,
-   "our_max": 11.0,
+   "our_close": 7.41,
+   "our_max": 11.82,
    "our_close_reg": 0.0,
    "our_max_reg": 0.0,
    "weak": 3,
-   "monkey_close": 5.64,
+   "monkey_close": 4.87,
    "monkey_max": 9.36,
-   "market_twse_close": -6.65,
+   "market_twse_close": -4.72,
    "market_twse_max": -1.01,
-   "market_otc_close": -6.17,
+   "market_otc_close": -6.08,
    "market_otc_max": 0.41
   },
   {
    "date": "2026-11-27",
    "entry_date": "2026-11-30",
-   "days": 17,
+   "days": 18,
    "status": "running",
-   "our_close": 22.17,
-   "our_max": 24.29,
+   "our_close": 23.8,
+   "our_max": 26.03,
    "our_close_reg": 0.0,
    "our_max_reg": 0.0,
    "weak": 2,
-   "monkey_close": -2.4,
-   "monkey_max": 7.5,
-   "market_twse_close": -7.32,
+   "monkey_close": -1.67,
+   "monkey_max": 7.62,
+   "market_twse_close": -5.41,
    "market_twse_max": 4.55,
-   "market_otc_close": -1.52,
+   "market_otc_close": -1.43,
    "market_otc_max": 10.36
   },
   {
    "date": "2026-11-13",
    "entry_date": "2026-11-16",
-   "days": 27,
+   "days": 28,
    "status": "running",
-   "our_close": -6.42,
-   "our_max": 4.64,
+   "our_close": -6.18,
+   "our_max": 4.81,
    "our_close_reg": 0.0,
    "our_max_reg": 0.0,
    "weak": 5,
    "monkey_close": -9.13,
    "monkey_max": 2.68,
-   "market_twse_close": -7.98,
+   "market_twse_close": -8.79,
    "market_twse_max": -0.74,
-   "market_otc_close": -7.97,
+   "market_otc_close": -8.66,
    "market_otc_max": -1.77
   },
   {
    "date": "2026-11-06",
    "entry_date": "2026-11-09",
-   "days": 32,
+   "days": 33,
    "status": "settled",
    "our_close": -4.43,
    "our_max": 16.54,
@@ -108,7 +108,7 @@
   {
    "date": "2026-10-30",
    "entry_date": "2026-11-02",
-   "days": 37,
+   "days": 38,
    "status": "settled",
    "our_close": -9.44,
    "our_max": 1.07,
@@ -125,24 +125,24 @@
   {
    "date": "2026-10-22",
    "entry_date": "2026-10-27",
-   "days": 41,
+   "days": 42,
    "status": "running",
-   "our_close": -7.32,
-   "our_max": 9.93,
-   "our_close_reg": -7.32,
-   "our_max_reg": 9.93,
+   "our_close": -6.68,
+   "our_max": 10.57,
+   "our_close_reg": -6.68,
+   "our_max_reg": 10.57,
    "weak": 0,
    "monkey_close": -10.62,
    "monkey_max": 17.64,
-   "market_twse_close": -12.91,
+   "market_twse_close": -17.09,
    "market_twse_max": 2.1,
-   "market_otc_close": -22.92,
+   "market_otc_close": -27.46,
    "market_otc_max": 3.72
   },
   {
    "date": "2026-10-16",
    "entry_date": "2026-10-19",
-   "days": 45,
+   "days": 46,
    "status": "settled",
    "our_close": -11.9,
    "our_max": 6.24,
@@ -159,7 +159,7 @@
   {
    "date": "2026-10-08",
    "entry_date": "2026-10-12",
-   "days": 50,
+   "days": 51,
    "status": "settled",
    "our_close": -8.02,
    "our_max": 3.27,
@@ -176,7 +176,7 @@
   {
    "date": "2026-10-02",
    "entry_date": "2026-10-05",
-   "days": 54,
+   "days": 55,
    "status": "settled",
    "our_close": -6.74,
    "our_max": 10.98,
@@ -193,7 +193,7 @@
   {
    "date": "2026-09-24",
    "entry_date": "2026-09-29",
-   "days": 58,
+   "days": 59,
    "status": "settled",
    "our_close": -0.77,
    "our_max": 9.87,
@@ -210,7 +210,7 @@
   {
    "date": "2026-09-18",
    "entry_date": "2026-09-21",
-   "days": 62,
+   "days": 63,
    "status": "settled",
    "our_close": -6.79,
    "our_max": 8.95,
@@ -227,7 +227,7 @@
   {
    "date": "2026-09-11",
    "entry_date": "2026-09-14",
-   "days": 67,
+   "days": 68,
    "status": "settled",
    "our_close": -3.98,
    "our_max": 2.58,
@@ -244,7 +244,7 @@
   {
    "date": "2026-09-04",
    "entry_date": "2026-09-07",
-   "days": 72,
+   "days": 73,
    "status": "settled",
    "our_close": -3.32,
    "our_max": 7.97,
@@ -261,7 +261,7 @@
   {
    "date": "2026-08-28",
    "entry_date": "2026-08-31",
-   "days": 77,
+   "days": 78,
    "status": "settled",
    "our_close": 2.49,
    "our_max": 13.69,
@@ -278,7 +278,7 @@
   {
    "date": "2026-08-21",
    "entry_date": "2026-08-24",
-   "days": 82,
+   "days": 83,
    "status": "settled",
    "our_close": -0.7,
    "our_max": 7.42,
@@ -295,7 +295,7 @@
   {
    "date": "2026-08-14",
    "entry_date": "2026-08-17",
-   "days": 87,
+   "days": 88,
    "status": "settled",
    "our_close": 0.05,
    "our_max": 10.87,
@@ -312,7 +312,7 @@
   {
    "date": "2026-08-07",
    "entry_date": "2026-08-10",
-   "days": 92,
+   "days": 93,
    "status": "settled",
    "our_close": 1.56,
    "our_max": 9.96,
@@ -329,7 +329,7 @@
   {
    "date": "2026-07-31",
    "entry_date": "2026-08-03",
-   "days": 97,
+   "days": 98,
    "status": "settled",
    "our_close": -1.03,
    "our_max": 4.36,
@@ -346,7 +346,7 @@
   {
    "date": "2026-07-24",
    "entry_date": "2026-07-27",
-   "days": 102,
+   "days": 103,
    "status": "settled",
    "our_close": 9.02,
    "our_max": 25.08,
@@ -363,7 +363,7 @@
   {
    "date": "2026-07-17",
    "entry_date": "2026-07-20",
-   "days": 107,
+   "days": 108,
    "status": "settled",
    "our_close": 17.21,
    "our_max": 22.05,
@@ -380,7 +380,7 @@
   {
    "date": "2026-07-09",
    "entry_date": "2026-07-13",
-   "days": 112,
+   "days": 113,
    "status": "settled",
    "our_close": -1.97,
    "our_max": 3.93,
@@ -397,7 +397,7 @@
   {
    "date": "2026-07-03",
    "entry_date": "2026-07-06",
-   "days": 116,
+   "days": 117,
    "status": "settled",
    "our_close": -10.57,
    "our_max": 21.38,
@@ -414,7 +414,7 @@
   {
    "date": "2026-06-26",
    "entry_date": "2026-06-29",
-   "days": 121,
+   "days": 122,
    "status": "settled",
    "our_close": 5.85,
    "our_max": 16.41,
@@ -431,7 +431,7 @@
   {
    "date": "2026-06-18",
    "entry_date": "2026-06-22",
-   "days": 126,
+   "days": 127,
    "status": "settled",
    "our_close": -7.53,
    "our_max": 7.64,
@@ -448,7 +448,7 @@
   {
    "date": "2026-06-12",
    "entry_date": "2026-06-15",
-   "days": 130,
+   "days": 131,
    "status": "settled",
    "our_close": -4.09,
    "our_max": 12.09,
@@ -465,7 +465,7 @@
   {
    "date": "2026-06-05",
    "entry_date": "2026-06-08",
-   "days": 135,
+   "days": 136,
    "status": "settled",
    "our_close": 1.38,
    "our_max": 20.55,
@@ -482,7 +482,7 @@
   {
    "date": "2026-05-29",
    "entry_date": "2026-06-01",
-   "days": 140,
+   "days": 141,
    "status": "settled",
    "our_close": 5.47,
    "our_max": 20.69,
@@ -499,7 +499,7 @@
   {
    "date": "2026-05-22",
    "entry_date": "2026-05-25",
-   "days": 145,
+   "days": 146,
    "status": "settled",
    "our_close": 6.08,
    "our_max": 20.72,
@@ -516,7 +516,7 @@
   {
    "date": "2026-05-15",
    "entry_date": "2026-05-18",
-   "days": 150,
+   "days": 151,
    "status": "settled",
    "our_close": 14.47,
    "our_max": 45.19,
@@ -533,7 +533,7 @@
   {
    "date": "2026-05-08",
    "entry_date": "2026-05-11",
-   "days": 155,
+   "days": 156,
    "status": "settled",
    "our_close": 18.17,
    "our_max": 28.55,
@@ -550,7 +550,7 @@
   {
    "date": "2026-04-30",
    "entry_date": "2026-05-04",
-   "days": 160,
+   "days": 161,
    "status": "settled",
    "our_close": 5.88,
    "our_max": 21.94,
@@ -567,7 +567,7 @@
   {
    "date": "2026-04-24",
    "entry_date": "2026-04-27",
-   "days": 164,
+   "days": 165,
    "status": "settled",
    "our_close": -2.16,
    "our_max": 12.35,
@@ -584,7 +584,7 @@
   {
    "date": "2026-04-17",
    "entry_date": "2026-04-20",
-   "days": 169,
+   "days": 170,
    "status": "settled",
    "our_close": -6.22,
    "our_max": 4.8,
@@ -601,7 +601,7 @@
   {
    "date": "2026-04-10",
    "entry_date": "2026-04-13",
-   "days": 174,
+   "days": 175,
    "status": "settled",
    "our_close": 1.2,
    "our_max": 22.1,
@@ -618,7 +618,7 @@
   {
    "date": "2026-04-02",
    "entry_date": "2026-04-07",
-   "days": 178,
+   "days": 179,
    "status": "settled",
    "our_close": 0.47,
    "our_max": 6.8,
@@ -635,7 +635,7 @@
   {
    "date": "2026-03-27",
    "entry_date": "2026-03-30",
-   "days": 182,
+   "days": 183,
    "status": "settled",
    "our_close": -1.98,
    "our_max": 4.19,
@@ -652,7 +652,7 @@
   {
    "date": "2026-03-20",
    "entry_date": "2026-03-23",
-   "days": 187,
+   "days": 188,
    "status": "settled",
    "our_close": -0.87,
    "our_max": 6.5,
@@ -669,7 +669,7 @@
   {
    "date": "2026-03-13",
    "entry_date": "2026-03-16",
-   "days": 192,
+   "days": 193,
    "status": "settled",
    "our_close": 12.49,
    "our_max": 28.99,
@@ -686,7 +686,7 @@
   {
    "date": "2026-03-06",
    "entry_date": "2026-03-09",
-   "days": 197,
+   "days": 198,
    "status": "settled",
    "our_close": -0.95,
    "our_max": 18.25,
@@ -703,7 +703,7 @@
   {
    "date": "2026-02-26",
    "entry_date": "2026-03-02",
-   "days": 202,
+   "days": 203,
    "status": "settled",
    "our_close": 15.58,
    "our_max": 30.37,
@@ -720,7 +720,7 @@
   {
    "date": "2026-02-11",
    "entry_date": "2026-02-23",
-   "days": 206,
+   "days": 207,
    "status": "settled",
    "our_close": 27.21,
    "our_max": 37.8,
@@ -737,7 +737,7 @@
   {
    "date": "2026-02-06",
    "entry_date": "2026-02-09",
-   "days": 209,
+   "days": 210,
    "status": "settled",
    "our_close": 6.16,
    "our_max": 12.19,
@@ -754,7 +754,7 @@
   {
    "date": "2026-01-30",
    "entry_date": "2026-02-02",
-   "days": 214,
+   "days": 215,
    "status": "settled",
    "our_close": -3.88,
    "our_max": 14.31,
@@ -771,7 +771,7 @@
   {
    "date": "2026-01-23",
    "entry_date": "2026-01-26",
-   "days": 219,
+   "days": 220,
    "status": "settled",
    "our_close": -9.95,
    "our_max": 5.31,
@@ -788,7 +788,7 @@
   {
    "date": "2026-01-16",
    "entry_date": "2026-01-19",
-   "days": 224,
+   "days": 225,
    "status": "settled",
    "our_close": -8.72,
    "our_max": 12.23,
@@ -805,7 +805,7 @@
   {
    "date": "2026-01-09",
    "entry_date": "2026-01-12",
-   "days": 229,
+   "days": 230,
    "status": "settled",
    "our_close": 18.79,
    "our_max": 53.45,
@@ -822,7 +822,7 @@
   {
    "date": "2026-01-02",
    "entry_date": "2026-01-05",
-   "days": 234,
+   "days": 235,
    "status": "settled",
    "our_close": 4.63,
    "our_max": 32.35,
@@ -839,7 +839,7 @@
   {
    "date": "2025-12-26",
    "entry_date": "2025-12-29",
-   "days": 238,
+   "days": 239,
    "status": "settled",
    "our_close": -2.14,
    "our_max": 17.63,
@@ -856,7 +856,7 @@
   {
    "date": "2025-12-19",
    "entry_date": "2025-12-22",
-   "days": 242,
+   "days": 243,
    "status": "settled",
    "our_close": 10.19,
    "our_max": 26.68,
@@ -873,7 +873,7 @@
   {
    "date": "2025-12-12",
    "entry_date": "2025-12-15",
-   "days": 247,
+   "days": 248,
    "status": "settled",
    "our_close": 11.8,
    "our_max": 26.28,
@@ -890,7 +890,7 @@
   {
    "date": "2025-12-05",
    "entry_date": "2025-12-08",
-   "days": 252,
+   "days": 253,
    "status": "settled",
    "our_close": 4.41,
    "our_max": 12.21,
@@ -907,7 +907,7 @@
   {
    "date": "2025-11-28",
    "entry_date": "2025-12-01",
-   "days": 257,
+   "days": 258,
    "status": "settled",
    "our_close": -1.15,
    "our_max": 9.18,
@@ -924,7 +924,7 @@
   {
    "date": "2025-11-21",
    "entry_date": "2025-11-24",
-   "days": 262,
+   "days": 263,
    "status": "settled",
    "our_close": -3.98,
    "our_max": 6.61,
@@ -941,7 +941,7 @@
   {
    "date": "2025-11-14",
    "entry_date": "2025-11-17",
-   "days": 267,
+   "days": 268,
    "status": "settled",
    "our_close": 13.03,
    "our_max": 16.75,
@@ -958,7 +958,7 @@
   {
    "date": "2025-11-07",
    "entry_date": "2025-11-10",
-   "days": 272,
+   "days": 273,
    "status": "settled",
    "our_close": 2.95,
    "our_max": 11.56,
@@ -975,7 +975,7 @@
   {
    "date": "2025-10-31",
    "entry_date": "2025-11-03",
-   "days": 277,
+   "days": 278,
    "status": "settled",
    "our_close": 6.06,
    "our_max": 27.43,
@@ -992,7 +992,7 @@
   {
    "date": "2025-10-23",
    "entry_date": "2025-10-27",
-   "days": 282,
+   "days": 283,
    "status": "settled",
    "our_close": -7.13,
    "our_max": 2.54,
@@ -1009,7 +1009,7 @@
   {
    "date": "2025-10-17",
    "entry_date": "2025-10-20",
-   "days": 286,
+   "days": 287,
    "status": "settled",
    "our_close": -1.67,
    "our_max": 5.63,
@@ -1026,7 +1026,7 @@
   {
    "date": "2025-10-09",
    "entry_date": "2025-10-13",
-   "days": 291,
+   "days": 292,
    "status": "settled",
    "our_close": 5.51,
    "our_max": 18.65,
@@ -1043,7 +1043,7 @@
   {
    "date": "2025-10-03",
    "entry_date": "2025-10-07",
-   "days": 294,
+   "days": 295,
    "status": "settled",
    "our_close": 2.2,
    "our_max": 11.66,
@@ -1060,7 +1060,7 @@
   {
    "date": "2025-09-26",
    "entry_date": "2025-09-30",
-   "days": 298,
+   "days": 299,
    "status": "settled",
    "our_close": -1.21,
    "our_max": 8.49,
@@ -1077,7 +1077,7 @@
   {
    "date": "2025-09-19",
    "entry_date": "2025-09-22",
-   "days": 303,
+   "days": 304,
    "status": "settled",
    "our_close": -1.1,
    "our_max": 7.58,
@@ -1094,7 +1094,7 @@
   {
    "date": "2025-09-12",
    "entry_date": "2025-09-15",
-   "days": 308,
+   "days": 309,
    "status": "settled",
    "our_close": -1.36,
    "our_max": 3.4,
@@ -1111,7 +1111,7 @@
   {
    "date": "2025-09-05",
    "entry_date": "2025-09-08",
-   "days": 313,
+   "days": 314,
    "status": "settled",
    "our_close": 3.14,
    "our_max": 13.92,
@@ -1128,7 +1128,7 @@
   {
    "date": "2025-08-29",
    "entry_date": "2025-09-01",
-   "days": 318,
+   "days": 319,
    "status": "settled",
    "our_close": 0.87,
    "our_max": 13.43,
@@ -1145,7 +1145,7 @@
   {
    "date": "2025-08-22",
    "entry_date": "2025-08-25",
-   "days": 323,
+   "days": 324,
    "status": "settled",
    "our_close": -4.92,
    "our_max": 4.02,
@@ -1162,7 +1162,7 @@
   {
    "date": "2025-08-15",
    "entry_date": "2025-08-18",
-   "days": 328,
+   "days": 329,
    "status": "settled",
    "our_close": -3.18,
    "our_max": 3.35,
@@ -1179,7 +1179,7 @@
   {
    "date": "2025-08-08",
    "entry_date": "2025-08-11",
-   "days": 333,
+   "days": 334,
    "status": "settled",
    "our_close": -1.32,
    "our_max": 2.61,
@@ -1196,7 +1196,7 @@
   {
    "date": "2025-08-01",
    "entry_date": "2025-08-04",
-   "days": 338,
+   "days": 339,
    "status": "settled",
    "our_close": 18.4,
    "our_max": 34.15,
@@ -1213,7 +1213,7 @@
   {
    "date": "2025-07-25",
    "entry_date": "2025-07-28",
-   "days": 343,
+   "days": 344,
    "status": "settled",
    "our_close": 2.54,
    "our_max": 10.68,
@@ -1230,7 +1230,7 @@
   {
    "date": "2025-07-18",
    "entry_date": "2025-07-21",
-   "days": 348,
+   "days": 349,
    "status": "settled",
    "our_close": 1.52,
    "our_max": 6.56,
@@ -1247,7 +1247,7 @@
   {
    "date": "2025-07-11",
    "entry_date": "2025-07-14",
-   "days": 353,
+   "days": 354,
    "status": "settled",
    "our_close": 0.31,
    "our_max": 4.34,
@@ -1264,7 +1264,7 @@
   {
    "date": "2025-07-04",
    "entry_date": "2025-07-07",
-   "days": 358,
+   "days": 359,
    "status": "settled",
    "our_close": -0.67,
    "our_max": 5.31,
@@ -1281,7 +1281,7 @@
   {
    "date": "2025-06-27",
    "entry_date": "2025-06-30",
-   "days": 363,
+   "days": 364,
    "status": "settled",
    "our_close": 2.82,
    "our_max": 9.13,
@@ -1298,7 +1298,7 @@
   {
    "date": "2025-06-20",
    "entry_date": "2025-06-23",
-   "days": 368,
+   "days": 369,
    "status": "settled",
    "our_close": -1.32,
    "our_max": 2.51,
@@ -1315,7 +1315,7 @@
   {
    "date": "2025-06-13",
    "entry_date": "2025-06-16",
-   "days": 373,
+   "days": 374,
    "status": "settled",
    "our_close": 1.34,
    "our_max": 5.61,
@@ -1332,7 +1332,7 @@
   {
    "date": "2025-06-06",
    "entry_date": "2025-06-09",
-   "days": 378,
+   "days": 379,
    "status": "settled",
    "our_close": -2.93,
    "our_max": 3.52,
@@ -1349,7 +1349,7 @@
   {
    "date": "2025-05-29",
    "entry_date": "2025-06-02",
-   "days": 383,
+   "days": 384,
    "status": "settled",
    "our_close": 17.76,
    "our_max": 23.58,
@@ -1366,7 +1366,7 @@
   {
    "date": "2025-05-23",
    "entry_date": "2025-05-26",
-   "days": 387,
+   "days": 388,
    "status": "settled",
    "our_close": 8.16,
    "our_max": 16.05,
@@ -1383,7 +1383,7 @@
   {
    "date": "2025-05-16",
    "entry_date": "2025-05-19",
-   "days": 392,
+   "days": 393,
    "status": "settled",
    "our_close": -4.35,
    "our_max": 2.29,
@@ -1400,7 +1400,7 @@
   {
    "date": "2025-05-09",
    "entry_date": "2025-05-12",
-   "days": 397,
+   "days": 398,
    "status": "settled",
    "our_close": 1.96,
    "our_max": 6.15,
@@ -1417,7 +1417,7 @@
   {
    "date": "2025-05-02",
    "entry_date": "2025-05-05",
-   "days": 402,
+   "days": 403,
    "status": "settled",
    "our_close": -3.75,
    "our_max": 5.85,
@@ -1434,7 +1434,7 @@
   {
    "date": "2025-04-25",
    "entry_date": "2025-04-28",
-   "days": 406,
+   "days": 407,
    "status": "settled",
    "our_close": 12.53,
    "our_max": 33.38,
@@ -1451,7 +1451,7 @@
   {
    "date": "2025-04-11",
    "entry_date": "2025-04-14",
-   "days": 416,
+   "days": 417,
    "status": "settled",
    "our_close": -1.43,
    "our_max": 10.95,
@@ -1468,7 +1468,7 @@
   {
    "date": "2025-04-02",
    "entry_date": "2025-04-07",
-   "days": 421,
+   "days": 422,
    "status": "settled",
    "our_close": 6.84,
    "our_max": 11.56,
@@ -1485,7 +1485,7 @@
   {
    "date": "2025-03-28",
    "entry_date": "2025-03-31",
-   "days": 424,
+   "days": 425,
    "status": "settled",
    "our_close": -8.48,
    "our_max": 1.92,
@@ -1502,7 +1502,7 @@
   {
    "date": "2025-03-21",
    "entry_date": "2025-03-24",
-   "days": 429,
+   "days": 430,
    "status": "settled",
    "our_close": -7.5,
    "our_max": 8.78,
@@ -1519,7 +1519,7 @@
   {
    "date": "2025-03-14",
    "entry_date": "2025-03-17",
-   "days": 434,
+   "days": 435,
    "status": "settled",
    "our_close": -7.3,
    "our_max": 3.47,
@@ -1536,7 +1536,7 @@
   {
    "date": "2025-03-07",
    "entry_date": "2025-03-10",
-   "days": 439,
+   "days": 440,
    "status": "settled",
    "our_close": -9.27,
    "our_max": 4.09,
@@ -1553,7 +1553,7 @@
   {
    "date": "2025-02-27",
    "entry_date": "2025-03-03",
-   "days": 444,
+   "days": 445,
    "status": "settled",
    "our_close": -9.67,
    "our_max": 4.37,
@@ -1570,7 +1570,7 @@
   {
    "date": "2025-02-21",
    "entry_date": "2025-02-24",
-   "days": 448,
+   "days": 449,
    "status": "settled",
    "our_close": -5.5,
    "our_max": 11.39,
@@ -1587,7 +1587,7 @@
   {
    "date": "2025-02-14",
    "entry_date": "2025-02-17",
-   "days": 453,
+   "days": 454,
    "status": "settled",
    "our_close": -1.71,
    "our_max": 5.12,
@@ -1604,7 +1604,7 @@
   {
    "date": "2025-02-07",
    "entry_date": "2025-02-10",
-   "days": 458,
+   "days": 459,
    "status": "settled",
    "our_close": -5.12,
    "our_max": 4.59,
@@ -1621,7 +1621,7 @@
   {
    "date": "2025-01-22",
    "entry_date": "2025-02-03",
-   "days": 463,
+   "days": 464,
    "status": "settled",
    "our_close": -9.28,
    "our_max": 2.7,
@@ -1638,7 +1638,7 @@
   {
    "date": "2025-01-17",
    "entry_date": "2025-01-20",
-   "days": 466,
+   "days": 467,
    "status": "settled",
    "our_close": -2.81,
    "our_max": 3.25,
@@ -1655,7 +1655,7 @@
   {
    "date": "2025-01-10",
    "entry_date": "2025-01-13",
-   "days": 471,
+   "days": 472,
    "status": "settled",
    "our_close": 2.79,
    "our_max": 11.0,
@@ -1672,7 +1672,7 @@
   {
    "date": "2025-01-03",
    "entry_date": "2025-01-06",
-   "days": 476,
+   "days": 477,
    "status": "settled",
    "our_close": -3.39,
    "our_max": 9.17,
@@ -1691,54 +1691,39 @@
   {
    "date": "2026-12-18",
    "entry_date": "2026-12-21",
-   "days": 2,
+   "days": 3,
    "status": "running",
    "weak": 4,
    "our": [
-    {
-     "code": "4105",
-     "name": "東洋",
-     "market": "OTC",
-     "regime": 0,
-     "entry": 88.9,
-     "cur": 91.9,
-     "hi": 92.2,
-     "rc": 3.37,
-     "rm": 3.71,
-     "exited": false,
-     "hold": 2,
-     "exit_date": "2026-12-23",
-     "weight": 0.5631
-    },
     {
      "code": "2504",
      "name": "國產",
      "market": "TWSE",
      "regime": 0,
      "entry": 32.15,
-     "cur": 33.0,
-     "hi": 33.0,
-     "rc": 2.64,
-     "rm": 2.64,
+     "cur": 33.5,
+     "hi": 33.5,
+     "rc": 4.2,
+     "rm": 4.2,
      "exited": false,
-     "hold": 2,
-     "exit_date": "2026-12-23",
+     "hold": 3,
+     "exit_date": "2026-12-24",
      "weight": 0.2998
     },
     {
-     "code": "2480",
-     "name": "敦陽科",
-     "market": "TWSE",
+     "code": "4105",
+     "name": "東洋",
+     "market": "OTC",
      "regime": 0,
-     "entry": 204.0,
-     "cur": 200.5,
-     "hi": 211.5,
-     "rc": -1.72,
-     "rm": 3.68,
+     "entry": 88.9,
+     "cur": 92.0,
+     "hi": 92.4,
+     "rc": 3.49,
+     "rm": 3.94,
      "exited": false,
-     "hold": 2,
-     "exit_date": "2026-12-23",
-     "weight": 0.0974
+     "hold": 3,
+     "exit_date": "2026-12-24",
+     "weight": 0.5631
     },
     {
      "code": "6108",
@@ -1746,97 +1731,112 @@
      "market": "TWSE",
      "regime": 0,
      "entry": 48.15,
-     "cur": 44.5,
+     "cur": 48.95,
      "hi": 52.8,
-     "rc": -7.58,
+     "rc": 1.66,
      "rm": 9.66,
      "exited": false,
-     "hold": 2,
-     "exit_date": "2026-12-23",
+     "hold": 3,
+     "exit_date": "2026-12-24",
      "weight": 0.0397
+    },
+    {
+     "code": "2480",
+     "name": "敦陽科",
+     "market": "TWSE",
+     "regime": 0,
+     "entry": 204.0,
+     "cur": 203.0,
+     "hi": 211.5,
+     "rc": -0.49,
+     "rm": 3.68,
+     "exited": false,
+     "hold": 3,
+     "exit_date": "2026-12-24",
+     "weight": 0.0974
     }
    ],
    "monkey": [
     {
-     "code": "6692",
-     "name": "進能服",
-     "market": "OTC",
-     "regime": 1,
-     "entry": 19.45,
-     "cur": 20.2,
-     "hi": 20.2,
-     "rc": 3.86,
-     "rm": 3.86,
-     "exited": false,
-     "hold": 2,
-     "exit_date": "2026-12-23"
-    },
-    {
-     "code": "4153",
-     "name": "鈺緯",
-     "market": "OTC",
-     "regime": 1,
-     "entry": 32.3,
-     "cur": 32.9,
-     "hi": 33.3,
-     "rc": 1.86,
-     "rm": 3.1,
-     "exited": false,
-     "hold": 2,
-     "exit_date": "2026-12-23"
-    },
-    {
-     "code": "2850",
-     "name": "新產",
+     "code": "4439",
+     "name": "冠星-KY",
      "market": "TWSE",
      "regime": 1,
-     "entry": 144.5,
-     "cur": 140.0,
-     "hi": 146.5,
-     "rc": -3.11,
-     "rm": 1.38,
+     "entry": 94.3,
+     "cur": 99.0,
+     "hi": 100.5,
+     "rc": 4.98,
+     "rm": 6.57,
      "exited": false,
-     "hold": 2,
-     "exit_date": "2026-12-23"
+     "hold": 3,
+     "exit_date": "2026-12-24"
     },
     {
-     "code": "2542",
-     "name": "興富發",
+     "code": "4967",
+     "name": "十銓",
      "market": "TWSE",
      "regime": 1,
-     "entry": 38.9,
-     "cur": 37.6,
-     "hi": 39.65,
-     "rc": -3.34,
-     "rm": 1.93,
+     "entry": 208.5,
+     "cur": 210.5,
+     "hi": 215.0,
+     "rc": 0.96,
+     "rm": 3.12,
      "exited": false,
-     "hold": 2,
-     "exit_date": "2026-12-23"
+     "hold": 3,
+     "exit_date": "2026-12-24"
     },
     {
-     "code": "3663",
-     "name": "鑫科",
+     "code": "1434",
+     "name": "福懋",
+     "market": "TWSE",
+     "regime": 1,
+     "entry": 15.3,
+     "cur": 15.2,
+     "hi": 15.6,
+     "rc": -0.65,
+     "rm": 1.96,
+     "exited": false,
+     "hold": 3,
+     "exit_date": "2026-12-24"
+    },
+    {
+     "code": "5531",
+     "name": "鄉林",
+     "market": "TWSE",
+     "regime": 1,
+     "entry": 6.19,
+     "cur": 5.96,
+     "hi": 6.28,
+     "rc": -3.72,
+     "rm": 1.45,
+     "exited": false,
+     "hold": 3,
+     "exit_date": "2026-12-24"
+    },
+    {
+     "code": "4923",
+     "name": "力士",
      "market": "OTC",
      "regime": 1,
-     "entry": 41.7,
-     "cur": 38.75,
-     "hi": 42.15,
-     "rc": -7.07,
-     "rm": 1.08,
+     "entry": 37.3,
+     "cur": 34.4,
+     "hi": 37.95,
+     "rc": -7.77,
+     "rm": 1.74,
      "exited": false,
-     "hold": 2,
-     "exit_date": "2026-12-23"
+     "hold": 3,
+     "exit_date": "2026-12-24"
     }
    ],
-   "market_twse_close": -4.38,
+   "market_twse_close": -2.41,
    "market_twse_max": 1.39,
-   "market_otc_close": -4.15,
+   "market_otc_close": -4.05,
    "market_otc_max": 0.77
   },
   {
    "date": "2026-12-11",
    "entry_date": "2026-12-14",
-   "days": 7,
+   "days": 8,
    "status": "running",
    "weak": 2,
    "our": [
@@ -1846,13 +1846,13 @@
      "market": "OTC",
      "regime": 0,
      "entry": 184.0,
-     "cur": 187.5,
-     "hi": 188.5,
-     "rc": 1.9,
-     "rm": 2.45,
+     "cur": 190.0,
+     "hi": 190.0,
+     "rc": 3.26,
+     "rm": 3.26,
      "exited": false,
-     "hold": 7,
-     "exit_date": "2026-12-23",
+     "hold": 8,
+     "exit_date": "2026-12-24",
      "weight": 0.2768
     },
     {
@@ -1866,92 +1866,92 @@
      "rc": -0.76,
      "rm": 0.76,
      "exited": false,
-     "hold": 7,
-     "exit_date": "2026-12-23",
+     "hold": 8,
+     "exit_date": "2026-12-24",
      "weight": 0.7232
     }
    ],
    "monkey": [
     {
-     "code": "3078",
-     "name": "僑威",
+     "code": "8374",
+     "name": "羅昇",
+     "market": "TWSE",
+     "regime": 1,
+     "entry": 61.1,
+     "cur": 68.3,
+     "hi": 74.9,
+     "rc": 11.78,
+     "rm": 22.59,
+     "exited": false,
+     "hold": 8,
+     "exit_date": "2026-12-24"
+    },
+    {
+     "code": "6691",
+     "name": "洋基工程",
+     "market": "TWSE",
+     "regime": 1,
+     "entry": 542.0,
+     "cur": 575.0,
+     "hi": 601.0,
+     "rc": 6.09,
+     "rm": 10.89,
+     "exited": false,
+     "hold": 8,
+     "exit_date": "2026-12-24"
+    },
+    {
+     "code": "2597",
+     "name": "潤弘",
+     "market": "TWSE",
+     "regime": 1,
+     "entry": 194.0,
+     "cur": 202.0,
+     "hi": 203.5,
+     "rc": 4.12,
+     "rm": 4.9,
+     "exited": false,
+     "hold": 8,
+     "exit_date": "2026-12-24"
+    },
+    {
+     "code": "6918",
+     "name": "愛派司",
+     "market": "TWSE",
+     "regime": 1,
+     "entry": 77.5,
+     "cur": 76.5,
+     "hi": 78.5,
+     "rc": -1.29,
+     "rm": 1.29,
+     "exited": false,
+     "hold": 8,
+     "exit_date": "2026-12-24"
+    },
+    {
+     "code": "3363",
+     "name": "上詮",
      "market": "OTC",
      "regime": 1,
-     "entry": 32.55,
-     "cur": 34.45,
-     "hi": 35.6,
-     "rc": 5.84,
-     "rm": 9.37,
+     "entry": 236.0,
+     "cur": 218.0,
+     "hi": 254.0,
+     "rc": -7.63,
+     "rm": 7.63,
      "exited": false,
-     "hold": 7,
-     "exit_date": "2026-12-23"
-    },
-    {
-     "code": "2477",
-     "name": "美隆電",
-     "market": "TWSE",
-     "regime": 1,
-     "entry": 19.25,
-     "cur": 19.7,
-     "hi": 20.05,
-     "rc": 2.34,
-     "rm": 4.16,
-     "exited": false,
-     "hold": 7,
-     "exit_date": "2026-12-23"
-    },
-    {
-     "code": "5907",
-     "name": "大洋-KY",
-     "market": "TWSE",
-     "regime": 1,
-     "entry": 3.54,
-     "cur": 3.51,
-     "hi": 3.74,
-     "rc": -0.85,
-     "rm": 5.65,
-     "exited": false,
-     "hold": 7,
-     "exit_date": "2026-12-23"
-    },
-    {
-     "code": "6728",
-     "name": "上洋",
-     "market": "OTC",
-     "regime": 1,
-     "entry": 82.5,
-     "cur": 81.0,
-     "hi": 84.9,
-     "rc": -1.82,
-     "rm": 2.91,
-     "exited": false,
-     "hold": 7,
-     "exit_date": "2026-12-23"
-    },
-    {
-     "code": "3591",
-     "name": "艾笛森",
-     "market": "TWSE",
-     "regime": 1,
-     "entry": 19.55,
-     "cur": 19.1,
-     "hi": 20.15,
-     "rc": -2.3,
-     "rm": 3.07,
-     "exited": false,
-     "hold": 7,
-     "exit_date": "2026-12-23"
+     "hold": 8,
+     "exit_date": "2026-12-24"
     }
    ],
-   "market_twse_close": 0.95,
+   "market_twse_close": 3.03,
    "market_twse_max": 7.04,
-   "market_otc_close": 0.38,
+   "market_otc_close": 0.48,
    "market_otc_max": 5.53
   },
   {
    "date": "2026-12-04",
    "entry_date": "2026-12-07",
-   "days": 12,
+   "days": 13,
    "status": "running",
    "weak": 3,
    "our": [
@@ -1961,13 +1961,13 @@
      "market": "TWSE",
      "regime": 0,
      "entry": 97.1,
-     "cur": 115.0,
-     "hi": 115.0,
-     "rc": 18.43,
-     "rm": 18.43,
+     "cur": 117.5,
+     "hi": 117.5,
+     "rc": 21.01,
+     "rm": 21.01,
      "exited": false,
-     "hold": 12,
-     "exit_date": "2026-12-23",
+     "hold": 13,
+     "exit_date": "2026-12-24",
      "weight": 0.3149
     },
     {
@@ -1976,13 +1976,13 @@
      "market": "TWSE",
      "regime": 0,
      "entry": 21.55,
-     "cur": 22.4,
+     "cur": 22.55,
      "hi": 23.5,
-     "rc": 3.94,
+     "rc": 4.64,
      "rm": 9.05,
      "exited": false,
-     "hold": 12,
-     "exit_date": "2026-12-23",
+     "hold": 13,
+     "exit_date": "2026-12-24",
      "weight": 0.2847
     },
     {
@@ -1991,13 +1991,13 @@
      "market": "TWSE",
      "regime": 0,
      "entry": 11.45,
-     "cur": 11.15,
+     "cur": 11.3,
      "hi": 12.2,
-     "rc": -2.62,
+     "rc": -1.31,
      "rm": 6.55,
      "exited": false,
-     "hold": 12,
-     "exit_date": "2026-12-23",
+     "hold": 13,
+     "exit_date": "2026-12-24",
      "weight": 0.4004
     }
    ],
@@ -2008,13 +2008,13 @@
      "market": "OTC",
      "regime": 1,
      "entry": 107.0,
-     "cur": 124.0,
+     "cur": 119.0,
      "hi": 127.5,
-     "rc": 15.89,
+     "rc": 11.21,
      "rm": 19.16,
      "exited": false,
-     "hold": 12,
-     "exit_date": "2026-12-23"
+     "hold": 13,
+     "exit_date": "2026-12-24"
     },
     {
      "code": "4588",
@@ -2027,8 +2027,22 @@
      "rc": 5.35,
      "rm": 10.7,
      "exited": false,
-     "hold": 12,
-     "exit_date": "2026-12-23"
+     "hold": 13,
+     "exit_date": "2026-12-24"
+    },
+    {
+     "code": "3188",
+     "name": "鑫龍騰",
+     "market": "OTC",
+     "regime": 1,
+     "entry": 21.55,
+     "cur": 22.6,
+     "hi": 23.05,
+     "rc": 4.87,
+     "rm": 6.96,
+     "exited": false,
+     "hold": 13,
+     "exit_date": "2026-12-24"
     },
     {
      "code": "1264",
@@ -2041,22 +2055,8 @@
      "rc": 4.27,
      "rm": 4.88,
      "exited": false,
-     "hold": 12,
-     "exit_date": "2026-12-23"
-    },
-    {
-     "code": "3188",
-     "name": "鑫龍騰",
-     "market": "OTC",
-     "regime": 1,
-     "entry": 21.55,
-     "cur": 22.35,
-     "hi": 23.05,
-     "rc": 3.71,
-     "rm": 6.96,
-     "exited": false,
-     "hold": 12,
-     "exit_date": "2026-12-23"
+     "hold": 13,
+     "exit_date": "2026-12-24"
     },
     {
      "code": "3002",
@@ -2064,24 +2064,24 @@
      "market": "TWSE",
      "regime": 1,
      "entry": 14.7,
-     "cur": 14.55,
+     "cur": 14.5,
      "hi": 15.45,
-     "rc": -1.02,
+     "rc": -1.36,
      "rm": 5.1,
      "exited": false,
-     "hold": 12,
-     "exit_date": "2026-12-23"
+     "hold": 13,
+     "exit_date": "2026-12-24"
     }
    ],
-   "market_twse_close": -6.65,
+   "market_twse_close": -4.72,
    "market_twse_max": -1.01,
-   "market_otc_close": -6.17,
+   "market_otc_close": -6.08,
    "market_otc_max": 0.41
   },
   {
    "date": "2026-11-27",
    "entry_date": "2026-11-30",
-   "days": 17,
+   "days": 18,
    "status": "running",
    "weak": 2,
    "our": [
@@ -2091,13 +2091,13 @@
      "market": "TWSE",
      "regime": 0,
      "entry": 111.5,
-     "cur": 137.0,
-     "hi": 137.0,
-     "rc": 22.87,
-     "rm": 22.87,
+     "cur": 141.0,
+     "hi": 141.0,
+     "rc": 26.46,
+     "rm": 26.46,
      "exited": false,
-     "hold": 17,
-     "exit_date": "2026-12-23",
+     "hold": 18,
+     "exit_date": "2026-12-24",
      "weight": 0.4861
     },
     {
@@ -2106,13 +2106,13 @@
      "market": "OTC",
      "regime": 0,
      "entry": 43.7,
-     "cur": 53.1,
+     "cur": 53.0,
      "hi": 54.9,
-     "rc": 21.51,
+     "rc": 21.28,
      "rm": 25.63,
      "exited": false,
-     "hold": 17,
-     "exit_date": "2026-12-23",
+     "hold": 18,
+     "exit_date": "2026-12-24",
      "weight": 0.5139
     }
    ],
@@ -2124,12 +2124,12 @@
      "regime": 1,
      "entry": 35.55,
      "cur": 38.0,
-     "hi": 38.0,
+     "hi": 38.2,
      "rc": 6.89,
-     "rm": 6.89,
+     "rm": 7.45,
      "exited": false,
-     "hold": 17,
-     "exit_date": "2026-12-23"
+     "hold": 18,
+     "exit_date": "2026-12-24"
     },
     {
      "code": "8916",
@@ -2137,13 +2137,13 @@
      "market": "OTC",
      "regime": 1,
      "entry": 38.1,
-     "cur": 38.5,
+     "cur": 38.4,
      "hi": 40.75,
-     "rc": 1.05,
+     "rc": 0.79,
      "rm": 6.96,
      "exited": false,
-     "hold": 17,
-     "exit_date": "2026-12-23"
+     "hold": 18,
+     "exit_date": "2026-12-24"
     },
     {
      "code": "3060",
@@ -2151,13 +2151,13 @@
      "market": "TWSE",
      "regime": 1,
      "entry": 23.0,
-     "cur": 21.85,
+     "cur": 22.0,
      "hi": 25.5,
-     "rc": -5.0,
+     "rc": -4.35,
      "rm": 10.87,
      "exited": false,
-     "hold": 17,
-     "exit_date": "2026-12-23"
+     "hold": 18,
+     "exit_date": "2026-12-24"
     },
     {
      "code": "3310",
@@ -2165,13 +2165,13 @@
      "market": "OTC",
      "regime": 1,
      "entry": 72.5,
-     "cur": 68.6,
+     "cur": 69.3,
      "hi": 74.0,
-     "rc": -5.38,
+     "rc": -4.41,
      "rm": 2.07,
      "exited": false,
-     "hold": 17,
-     "exit_date": "2026-12-23"
+     "hold": 18,
+     "exit_date": "2026-12-24"
     },
     {
      "code": "3042",
@@ -2179,24 +2179,24 @@
      "market": "TWSE",
      "regime": 1,
      "entry": 130.5,
-     "cur": 118.0,
+     "cur": 121.0,
      "hi": 144.5,
-     "rc": -9.58,
+     "rc": -7.28,
      "rm": 10.73,
      "exited": false,
-     "hold": 17,
-     "exit_date": "2026-12-23"
+     "hold": 18,
+     "exit_date": "2026-12-24"
     }
    ],
-   "market_twse_close": -7.32,
+   "market_twse_close": -5.41,
    "market_twse_max": 4.55,
-   "market_otc_close": -1.52,
+   "market_otc_close": -1.43,
    "market_otc_max": 10.36
   },
   {
    "date": "2026-11-13",
    "entry_date": "2026-11-16",
-   "days": 27,
+   "days": 28,
    "status": "running",
    "weak": 5,
    "our": [
@@ -2206,13 +2206,13 @@
      "market": "OTC",
      "regime": 0,
      "entry": 169.0,
-     "cur": 187.5,
-     "hi": 188.5,
-     "rc": 10.95,
-     "rm": 11.54,
+     "cur": 190.0,
+     "hi": 190.0,
+     "rc": 12.43,
+     "rm": 12.43,
      "exited": false,
-     "hold": 27,
-     "exit_date": "2026-12-23",
+     "hold": 28,
+     "exit_date": "2026-12-24",
      "weight": 0.1975
     },
     {
@@ -2221,13 +2221,13 @@
      "market": "TWSE",
      "regime": 0,
      "entry": 48.1,
-     "cur": 45.7,
+     "cur": 45.6,
      "hi": 49.95,
-     "rc": -4.99,
+     "rc": -5.2,
      "rm": 3.85,
      "exited": false,
-     "hold": 27,
-     "exit_date": "2026-12-23",
+     "hold": 28,
+     "exit_date": "2026-12-24",
      "weight": 0.2674
     },
     {
@@ -2348,15 +2348,15 @@
      "exit_date": "2026-12-14"
     }
    ],
-   "market_twse_close": -7.98,
+   "market_twse_close": -8.79,
    "market_twse_max": -0.74,
-   "market_otc_close": -7.97,
+   "market_otc_close": -8.66,
    "market_otc_max": -1.77
   },
   {
    "date": "2026-11-06",
    "entry_date": "2026-11-09",
-   "days": 32,
+   "days": 33,
    "status": "settled",
    "weak": 2,
    "our": [
@@ -2471,7 +2471,7 @@
   {
    "date": "2026-10-30",
    "entry_date": "2026-11-02",
-   "days": 37,
+   "days": 38,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -2631,7 +2631,7 @@
   {
    "date": "2026-10-22",
    "entry_date": "2026-10-27",
-   "days": 41,
+   "days": 42,
    "status": "running",
    "weak": 0,
    "our": [
@@ -2641,13 +2641,13 @@
      "market": "TWSE",
      "regime": 1,
      "entry": 98.1,
-     "cur": 137.0,
-     "hi": 137.0,
-     "rc": 39.65,
-     "rm": 39.65,
+     "cur": 141.0,
+     "hi": 141.0,
+     "rc": 43.73,
+     "rm": 43.73,
      "exited": false,
-     "hold": 41,
-     "exit_date": "2026-12-23",
+     "hold": 42,
+     "exit_date": "2026-12-24",
      "weight": 0.157
     },
     {
@@ -2783,15 +2783,15 @@
      "exit_date": "2026-11-24"
     }
    ],
-   "market_twse_close": -12.91,
+   "market_twse_close": -17.09,
    "market_twse_max": 2.1,
-   "market_otc_close": -22.92,
+   "market_otc_close": -27.46,
    "market_otc_max": 3.72
   },
   {
    "date": "2026-10-16",
    "entry_date": "2026-10-19",
-   "days": 45,
+   "days": 46,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -2951,7 +2951,7 @@
   {
    "date": "2026-10-08",
    "entry_date": "2026-10-12",
-   "days": 50,
+   "days": 51,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -3111,7 +3111,7 @@
   {
    "date": "2026-10-02",
    "entry_date": "2026-10-05",
-   "days": 54,
+   "days": 55,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -3271,7 +3271,7 @@
   {
    "date": "2026-09-24",
    "entry_date": "2026-09-29",
-   "days": 58,
+   "days": 59,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -3431,7 +3431,7 @@
   {
    "date": "2026-09-18",
    "entry_date": "2026-09-21",
-   "days": 62,
+   "days": 63,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -3591,7 +3591,7 @@
   {
    "date": "2026-09-11",
    "entry_date": "2026-09-14",
-   "days": 67,
+   "days": 68,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -3751,7 +3751,7 @@
   {
    "date": "2026-09-04",
    "entry_date": "2026-09-07",
-   "days": 72,
+   "days": 73,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -3911,7 +3911,7 @@
   {
    "date": "2026-08-28",
    "entry_date": "2026-08-31",
-   "days": 77,
+   "days": 78,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -4071,7 +4071,7 @@
   {
    "date": "2026-08-21",
    "entry_date": "2026-08-24",
-   "days": 82,
+   "days": 83,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -4231,7 +4231,7 @@
   {
    "date": "2026-08-14",
    "entry_date": "2026-08-17",
-   "days": 87,
+   "days": 88,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -4391,7 +4391,7 @@
   {
    "date": "2026-08-07",
    "entry_date": "2026-08-10",
-   "days": 92,
+   "days": 93,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -4551,7 +4551,7 @@
   {
    "date": "2026-07-31",
    "entry_date": "2026-08-03",
-   "days": 97,
+   "days": 98,
    "status": "settled",
    "weak": 5,
    "our": [
@@ -4711,7 +4711,7 @@
   {
    "date": "2026-07-24",
    "entry_date": "2026-07-27",
-   "days": 102,
+   "days": 103,
    "status": "settled",
    "weak": 1,
    "our": [
@@ -4871,7 +4871,7 @@
   {
    "date": "2026-07-17",
    "entry_date": "2026-07-20",
-   "days": 107,
+   "days": 108,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -5016,7 +5016,7 @@
   {
    "date": "2026-07-09",
    "entry_date": "2026-07-13",
-   "days": 112,
+   "days": 113,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -5176,7 +5176,7 @@
   {
    "date": "2026-07-03",
    "entry_date": "2026-07-06",
-   "days": 116,
+   "days": 117,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -5336,7 +5336,7 @@
   {
    "date": "2026-06-26",
    "entry_date": "2026-06-29",
-   "days": 121,
+   "days": 122,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -5496,7 +5496,7 @@
   {
    "date": "2026-06-18",
    "entry_date": "2026-06-22",
-   "days": 126,
+   "days": 127,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -5656,7 +5656,7 @@
   {
    "date": "2026-06-12",
    "entry_date": "2026-06-15",
-   "days": 130,
+   "days": 131,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -5816,7 +5816,7 @@
   {
    "date": "2026-06-05",
    "entry_date": "2026-06-08",
-   "days": 135,
+   "days": 136,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -5976,7 +5976,7 @@
   {
    "date": "2026-05-29",
    "entry_date": "2026-06-01",
-   "days": 140,
+   "days": 141,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -6136,7 +6136,7 @@
   {
    "date": "2026-05-22",
    "entry_date": "2026-05-25",
-   "days": 145,
+   "days": 146,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -6296,7 +6296,7 @@
   {
    "date": "2026-05-15",
    "entry_date": "2026-05-18",
-   "days": 150,
+   "days": 151,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -6456,7 +6456,7 @@
   {
    "date": "2026-05-08",
    "entry_date": "2026-05-11",
-   "days": 155,
+   "days": 156,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -6616,7 +6616,7 @@
   {
    "date": "2026-04-30",
    "entry_date": "2026-05-04",
-   "days": 160,
+   "days": 161,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -6776,7 +6776,7 @@
   {
    "date": "2026-04-24",
    "entry_date": "2026-04-27",
-   "days": 164,
+   "days": 165,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -6936,7 +6936,7 @@
   {
    "date": "2026-04-17",
    "entry_date": "2026-04-20",
-   "days": 169,
+   "days": 170,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -7096,7 +7096,7 @@
   {
    "date": "2026-04-10",
    "entry_date": "2026-04-13",
-   "days": 174,
+   "days": 175,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -7256,7 +7256,7 @@
   {
    "date": "2026-04-02",
    "entry_date": "2026-04-07",
-   "days": 178,
+   "days": 179,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -7416,7 +7416,7 @@
   {
    "date": "2026-03-27",
    "entry_date": "2026-03-30",
-   "days": 182,
+   "days": 183,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -7576,7 +7576,7 @@
   {
    "date": "2026-03-20",
    "entry_date": "2026-03-23",
-   "days": 187,
+   "days": 188,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -7736,7 +7736,7 @@
   {
    "date": "2026-03-13",
    "entry_date": "2026-03-16",
-   "days": 192,
+   "days": 193,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -7896,7 +7896,7 @@
   {
    "date": "2026-03-06",
    "entry_date": "2026-03-09",
-   "days": 197,
+   "days": 198,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -8056,7 +8056,7 @@
   {
    "date": "2026-02-26",
    "entry_date": "2026-03-02",
-   "days": 202,
+   "days": 203,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -8216,7 +8216,7 @@
   {
    "date": "2026-02-11",
    "entry_date": "2026-02-23",
-   "days": 206,
+   "days": 207,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -8376,7 +8376,7 @@
   {
    "date": "2026-02-06",
    "entry_date": "2026-02-09",
-   "days": 209,
+   "days": 210,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -8536,7 +8536,7 @@
   {
    "date": "2026-01-30",
    "entry_date": "2026-02-02",
-   "days": 214,
+   "days": 215,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -8696,7 +8696,7 @@
   {
    "date": "2026-01-23",
    "entry_date": "2026-01-26",
-   "days": 219,
+   "days": 220,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -8856,7 +8856,7 @@
   {
    "date": "2026-01-16",
    "entry_date": "2026-01-19",
-   "days": 224,
+   "days": 225,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -9016,7 +9016,7 @@
   {
    "date": "2026-01-09",
    "entry_date": "2026-01-12",
-   "days": 229,
+   "days": 230,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -9176,7 +9176,7 @@
   {
    "date": "2026-01-02",
    "entry_date": "2026-01-05",
-   "days": 234,
+   "days": 235,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -9336,7 +9336,7 @@
   {
    "date": "2025-12-26",
    "entry_date": "2025-12-29",
-   "days": 238,
+   "days": 239,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -9496,7 +9496,7 @@
   {
    "date": "2025-12-19",
    "entry_date": "2025-12-22",
-   "days": 242,
+   "days": 243,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -9656,7 +9656,7 @@
   {
    "date": "2025-12-12",
    "entry_date": "2025-12-15",
-   "days": 247,
+   "days": 248,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -9816,7 +9816,7 @@
   {
    "date": "2025-12-05",
    "entry_date": "2025-12-08",
-   "days": 252,
+   "days": 253,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -9976,7 +9976,7 @@
   {
    "date": "2025-11-28",
    "entry_date": "2025-12-01",
-   "days": 257,
+   "days": 258,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -10136,7 +10136,7 @@
   {
    "date": "2025-11-21",
    "entry_date": "2025-11-24",
-   "days": 262,
+   "days": 263,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -10296,7 +10296,7 @@
   {
    "date": "2025-11-14",
    "entry_date": "2025-11-17",
-   "days": 267,
+   "days": 268,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -10456,7 +10456,7 @@
   {
    "date": "2025-11-07",
    "entry_date": "2025-11-10",
-   "days": 272,
+   "days": 273,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -10616,7 +10616,7 @@
   {
    "date": "2025-10-31",
    "entry_date": "2025-11-03",
-   "days": 277,
+   "days": 278,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -10776,7 +10776,7 @@
   {
    "date": "2025-10-23",
    "entry_date": "2025-10-27",
-   "days": 282,
+   "days": 283,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -10936,7 +10936,7 @@
   {
    "date": "2025-10-17",
    "entry_date": "2025-10-20",
-   "days": 286,
+   "days": 287,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -11081,7 +11081,7 @@
   {
    "date": "2025-10-09",
    "entry_date": "2025-10-13",
-   "days": 291,
+   "days": 292,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -11241,7 +11241,7 @@
   {
    "date": "2025-10-03",
    "entry_date": "2025-10-07",
-   "days": 294,
+   "days": 295,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -11401,7 +11401,7 @@
   {
    "date": "2025-09-26",
    "entry_date": "2025-09-30",
-   "days": 298,
+   "days": 299,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -11561,7 +11561,7 @@
   {
    "date": "2025-09-19",
    "entry_date": "2025-09-22",
-   "days": 303,
+   "days": 304,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -11721,7 +11721,7 @@
   {
    "date": "2025-09-12",
    "entry_date": "2025-09-15",
-   "days": 308,
+   "days": 309,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -11881,7 +11881,7 @@
   {
    "date": "2025-09-05",
    "entry_date": "2025-09-08",
-   "days": 313,
+   "days": 314,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -12041,7 +12041,7 @@
   {
    "date": "2025-08-29",
    "entry_date": "2025-09-01",
-   "days": 318,
+   "days": 319,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -12201,7 +12201,7 @@
   {
    "date": "2025-08-22",
    "entry_date": "2025-08-25",
-   "days": 323,
+   "days": 324,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -12361,7 +12361,7 @@
   {
    "date": "2025-08-15",
    "entry_date": "2025-08-18",
-   "days": 328,
+   "days": 329,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -12521,7 +12521,7 @@
   {
    "date": "2025-08-08",
    "entry_date": "2025-08-11",
-   "days": 333,
+   "days": 334,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -12681,7 +12681,7 @@
   {
    "date": "2025-08-01",
    "entry_date": "2025-08-04",
-   "days": 338,
+   "days": 339,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -12841,7 +12841,7 @@
   {
    "date": "2025-07-25",
    "entry_date": "2025-07-28",
-   "days": 343,
+   "days": 344,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -13001,7 +13001,7 @@
   {
    "date": "2025-07-18",
    "entry_date": "2025-07-21",
-   "days": 348,
+   "days": 349,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -13161,7 +13161,7 @@
   {
    "date": "2025-07-11",
    "entry_date": "2025-07-14",
-   "days": 353,
+   "days": 354,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -13321,7 +13321,7 @@
   {
    "date": "2025-07-04",
    "entry_date": "2025-07-07",
-   "days": 358,
+   "days": 359,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -13481,7 +13481,7 @@
   {
    "date": "2025-06-27",
    "entry_date": "2025-06-30",
-   "days": 363,
+   "days": 364,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -13641,7 +13641,7 @@
   {
    "date": "2025-06-20",
    "entry_date": "2025-06-23",
-   "days": 368,
+   "days": 369,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -13801,7 +13801,7 @@
   {
    "date": "2025-06-13",
    "entry_date": "2025-06-16",
-   "days": 373,
+   "days": 374,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -13961,7 +13961,7 @@
   {
    "date": "2025-06-06",
    "entry_date": "2025-06-09",
-   "days": 378,
+   "days": 379,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -14121,7 +14121,7 @@
   {
    "date": "2025-05-29",
    "entry_date": "2025-06-02",
-   "days": 383,
+   "days": 384,
    "status": "settled",
    "weak": 2,
    "our": [
@@ -14281,7 +14281,7 @@
   {
    "date": "2025-05-23",
    "entry_date": "2025-05-26",
-   "days": 387,
+   "days": 388,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -14441,7 +14441,7 @@
   {
    "date": "2025-05-16",
    "entry_date": "2025-05-19",
-   "days": 392,
+   "days": 393,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -14601,7 +14601,7 @@
   {
    "date": "2025-05-09",
    "entry_date": "2025-05-12",
-   "days": 397,
+   "days": 398,
    "status": "settled",
    "weak": 5,
    "our": [
@@ -14761,7 +14761,7 @@
   {
    "date": "2025-05-02",
    "entry_date": "2025-05-05",
-   "days": 402,
+   "days": 403,
    "status": "settled",
    "weak": 2,
    "our": [
@@ -14876,7 +14876,7 @@
   {
    "date": "2025-04-25",
    "entry_date": "2025-04-28",
-   "days": 406,
+   "days": 407,
    "status": "settled",
    "weak": 5,
    "our": [
@@ -15036,7 +15036,7 @@
   {
    "date": "2025-04-11",
    "entry_date": "2025-04-14",
-   "days": 416,
+   "days": 417,
    "status": "settled",
    "weak": 1,
    "our": [
@@ -15136,7 +15136,7 @@
   {
    "date": "2025-04-02",
    "entry_date": "2025-04-07",
-   "days": 421,
+   "days": 422,
    "status": "settled",
    "weak": 5,
    "our": [
@@ -15219,7 +15219,7 @@
    "monkey": [
     {
      "code": "3708",
-     "name": "上緯控股",
+     "name": "上緯投控",
      "market": "TWSE",
      "regime": 1,
      "entry": 68.4,
@@ -15296,7 +15296,7 @@
   {
    "date": "2025-03-28",
    "entry_date": "2025-03-31",
-   "days": 424,
+   "days": 425,
    "status": "settled",
    "weak": 5,
    "our": [
@@ -15456,7 +15456,7 @@
   {
    "date": "2025-03-21",
    "entry_date": "2025-03-24",
-   "days": 429,
+   "days": 430,
    "status": "settled",
    "weak": 4,
    "our": [
@@ -15602,7 +15602,7 @@
   {
    "date": "2025-03-14",
    "entry_date": "2025-03-17",
-   "days": 434,
+   "days": 435,
    "status": "settled",
    "weak": 5,
    "our": [
@@ -15762,7 +15762,7 @@
   {
    "date": "2025-03-07",
    "entry_date": "2025-03-10",
-   "days": 439,
+   "days": 440,
    "status": "settled",
    "weak": 4,
    "our": [
@@ -15922,7 +15922,7 @@
   {
    "date": "2025-02-27",
    "entry_date": "2025-03-03",
-   "days": 444,
+   "days": 445,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -16082,7 +16082,7 @@
   {
    "date": "2025-02-21",
    "entry_date": "2025-02-24",
-   "days": 448,
+   "days": 449,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -16242,7 +16242,7 @@
   {
    "date": "2025-02-14",
    "entry_date": "2025-02-17",
-   "days": 453,
+   "days": 454,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -16402,7 +16402,7 @@
   {
    "date": "2025-02-07",
    "entry_date": "2025-02-10",
-   "days": 458,
+   "days": 459,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -16562,7 +16562,7 @@
   {
    "date": "2025-01-22",
    "entry_date": "2025-02-03",
-   "days": 463,
+   "days": 464,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -16722,7 +16722,7 @@
   {
    "date": "2025-01-17",
    "entry_date": "2025-01-20",
-   "days": 466,
+   "days": 467,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -16882,7 +16882,7 @@
   {
    "date": "2025-01-10",
    "entry_date": "2025-01-13",
-   "days": 471,
+   "days": 472,
    "status": "settled",
    "weak": 0,
    "our": [
@@ -17042,7 +17042,7 @@
   {
    "date": "2025-01-03",
    "entry_date": "2025-01-06",
-   "days": 476,
+   "days": 477,
    "status": "settled",
    "weak": 1,
    "our": [
@@ -17201,15 +17201,15 @@
   }
  ],
  "avg": {
-  "our_close": 0.99,
-  "our_max": 12.6,
-  "our_close_reg": 0.75,
-  "our_max_reg": 10.81,
-  "monkey_close": 0.4,
-  "monkey_max": 10.09,
-  "market_twse_close": 4.29,
+  "our_close": 1.05,
+  "our_max": 12.65,
+  "our_close_reg": 0.76,
+  "our_max_reg": 10.82,
+  "monkey_close": 0.42,
+  "monkey_max": 10.14,
+  "market_twse_close": 4.32,
   "market_twse_max": 7.41,
-  "market_otc_close": 3.11,
+  "market_otc_close": 3.06,
   "market_otc_max": 7.15
  }
 }
